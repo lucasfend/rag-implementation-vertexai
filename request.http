@@ -1,0 +1,13 @@
+### 
+
+@baseUrl = http://localhost:8080
+
+
+### POST to /request using pdf context
+
+POST {{baseUrl}}/api/request HTTP/1.1
+Content-Type: application/json
+
+{
+  "message": "Qual a sala e o horário que o Mauricio Asenjo da aula?"
+}

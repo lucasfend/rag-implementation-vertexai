@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: project
+  data:
+    mongodb:
+      uri: ${MONGO_URI}
+      database: ${MONGO_DATABASE}
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+  ai:
+    openai:
+      url: ${OPENAI_API_URI}
+      api-key: ${OPENAI_API_KEY}
+      embedding:
+        options:
+          model: ${OPENAI_MODEL}
+
+google:
+  cloud:
+    project-id: ${GCLOUD_PROJECT_ID}
+    location: ${GCLOUD_LOCATION}
+    model: ${GCLOUD_MODEL}
